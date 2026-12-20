@@ -1,0 +1,5 @@
+﻿# Optional dependencies for the integrated mine-boundary CAD workflow:
+# build_mine_shp.py / _core.py and the shapefile in the lean bridge.
+pyproj>=3.4,<4
+pyshp>=2.3,<4
+matplotlib>=3.6,<4
